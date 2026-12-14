@@ -157,45 +157,6 @@
       text-transform: uppercase;
     }
 
-    /* ── Compte à rebours ── */
-    #countdown {
-      display: flex;
-      gap: 1.5rem;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-top: 2rem;
-    }
-    .countdown-block {
-      text-align: center;
-      min-width: 70px;
-      background: rgba(255,255,255,0.55);
-      border: 1px solid rgba(194,24,91,0.25);
-      border-radius: 12px;
-      padding: 0.75rem 0.5rem;
-    }
-    .countdown-number {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: var(--pink-deep);
-      display: block;
-      line-height: 1;
-    }
-    .countdown-label {
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--burgundy);
-      opacity: 0.8;
-      margin-top: 0.4rem;
-    }
-    .countdown-separator {
-      font-size: 1.6rem;
-      color: var(--smoke);
-      align-self: center;
-    }
-
     /* ── Infos ── */
     .info-grid {
       display: grid;
@@ -439,9 +400,9 @@
 <body>
 
   <nav>
+    <a href="#galerie">Photos</a>
     <a href="#infos">Infos</a>
     <a href="#programme">Programme</a>
-    <a href="#galerie">Photos</a>
   </nav>
 
   <!-- ══ HERO ══ -->
@@ -451,122 +412,6 @@
     </div>
     <p class="hero-subtitle">Tu es convié·e</p>
     <p class="hero-date" id="event-date">📅 12 Décembre 2026 · 16h00</p>
-
-    <!-- Compte à rebours -->
-    <div id="countdown">
-      <div class="countdown-block">
-        <span class="countdown-number" id="cd-days">--</span>
-        <span class="countdown-label">Jours</span>
-      </div>
-      <span class="countdown-separator">·</span>
-      <div class="countdown-block">
-        <span class="countdown-number" id="cd-hours">--</span>
-        <span class="countdown-label">Heures</span>
-      </div>
-      <span class="countdown-separator">·</span>
-      <div class="countdown-block">
-        <span class="countdown-number" id="cd-minutes">--</span>
-        <span class="countdown-label">Minutes</span>
-      </div>
-      <span class="countdown-separator">·</span>
-      <div class="countdown-block">
-        <span class="countdown-number" id="cd-seconds">--</span>
-        <span class="countdown-label">Secondes</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ INFOS PRATIQUES ══ -->
-  <section id="infos">
-    <h2 class="section-title">Informations pratiques</h2>
-    <div class="divider">♥</div>
-    <div class="info-grid">
-      <div class="info-card">
-        <span class="info-icon">📍</span>
-        <h3>Lieu</h3>
-        <p><strong>Stand de Volson</strong><br>Ch. du Stand<br>1009 Pully</p>
-        <a class="info-link" href="https://maps.app.goo.gl/BusHx8FU2bupFdVw5" target="_blank" rel="noopener">Voir sur Google Maps →</a>
-      </div>
-      <div class="info-card">
-        <span class="info-icon">🕰️</span>
-        <h3>Horaires</h3>
-        <p>De 16h00 à 21h00</p>
-      </div>
-      <div class="info-card">
-        <span class="info-icon">🎭</span>
-        <h3>Dress code</h3>
-        <p>Masque <strong>obligatoire</strong> !<br>Tenue de soirée élégante.<br>Couleurs : noir, rose et blanc.</p>
-      </div>
-      <div class="info-card">
-        <span class="info-icon">🎁</span>
-        <h3>Cadeaux</h3>
-        <p>Une boîte à enveloppes sera sur place pour aider Pauline à réaliser l’un de ses multiples rêves. ✨</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ PROGRAMME ══ -->
-  <section id="programme">
-    <h2 class="section-title">Programme de la soirée</h2>
-    <div class="divider">♥</div>
-    <ul class="programme-list">
-      <li class="programme-item">
-        <span class="programme-time">16h00</span>
-        <div class="programme-desc">
-          <strong>Ouverture du bal</strong>
-          <span>Accueil des invités</span>
-        </div>
-      </li>
-      <li class="programme-item">
-        <span class="programme-time">16h30</span>
-        <div class="programme-desc">
-          <strong>Bal masqué</strong>
-          <span>Première partie</span>
-        </div>
-      </li>
-      <li class="programme-item">
-        <span class="programme-time">17h30</span>
-        <div class="programme-desc">
-          <strong>L’énigme des masques</strong>
-          <span>Saurez-vous découvrir qui se cache derrière l’invité·e mystère ?</span>
-        </div>
-      </li>
-      <li class="programme-item">
-        <span class="programme-time">18h15</span>
-        <div class="programme-desc">
-          <strong>Bal masqué</strong>
-          <span>Deuxième partie</span>
-        </div>
-      </li>
-      <li class="programme-item">
-        <span class="programme-time">19h15</span>
-        <div class="programme-desc">
-          <strong>Place au gâteau !</strong>
-          <span>Happy Birthday Pauline ! 🎂</span>
-        </div>
-      </li>
-      <li class="programme-item">
-        <span class="programme-time">20h00</span>
-        <div class="programme-desc">
-          <strong>Grande tombola</strong>
-          <span>Tirage au sort</span>
-        </div>
-      </li>
-      <li class="programme-item">
-        <span class="programme-time">20h15</span>
-        <div class="programme-desc">
-          <strong>Bal masqué</strong>
-          <span>Dernière partie</span>
-        </div>
-      </li>
-      <li class="programme-item">
-        <span class="programme-time">21h00</span>
-        <div class="programme-desc">
-          <strong>Fin du bal…</strong>
-          <span>… et des festivités !</span>
-        </div>
-      </li>
-    </ul>
   </section>
 
   <!-- ══ GALERIE PHOTOS ══ -->
@@ -752,6 +597,99 @@
     <button class="lightbox-next" aria-label="Photo suivante">›</button>
   </div>
 
+  <!-- ══ INFOS PRATIQUES ══ -->
+  <section id="infos">
+    <h2 class="section-title">Informations pratiques</h2>
+    <div class="divider">♥</div>
+    <div class="info-grid">
+      <div class="info-card">
+        <span class="info-icon">📍</span>
+        <h3>Lieu</h3>
+        <p><strong>Stand de Volson</strong><br>Ch. du Stand<br>1009 Pully</p>
+        <a class="info-link" href="https://maps.app.goo.gl/BusHx8FU2bupFdVw5" target="_blank" rel="noopener">Voir sur Google Maps →</a>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">🕰️</span>
+        <h3>Horaires</h3>
+        <p>De 16h00 à 21h00</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">🎭</span>
+        <h3>Dress code</h3>
+        <p>Masque <strong>obligatoire</strong> !<br>Tenue de soirée élégante.<br>Couleurs : noir, rose et blanc.</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">🎁</span>
+        <h3>Cadeaux</h3>
+        <p>Une boîte à enveloppes sera sur place pour aider Pauline à réaliser l’un de ses multiples rêves. ✨</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROGRAMME ══ -->
+  <section id="programme">
+    <h2 class="section-title">Programme de la soirée</h2>
+    <div class="divider">♥</div>
+    <ul class="programme-list">
+      <li class="programme-item">
+        <span class="programme-time">16h00</span>
+        <div class="programme-desc">
+          <strong>Ouverture du bal</strong>
+          <span>Accueil des invités</span>
+        </div>
+      </li>
+      <li class="programme-item">
+        <span class="programme-time">16h30</span>
+        <div class="programme-desc">
+          <strong>Bal masqué</strong>
+          <span>Première partie</span>
+        </div>
+      </li>
+      <li class="programme-item">
+        <span class="programme-time">17h30</span>
+        <div class="programme-desc">
+          <strong>L’énigme des masques</strong>
+          <span>Saurez-vous découvrir qui se cache derrière l’invité·e mystère ?</span>
+        </div>
+      </li>
+      <li class="programme-item">
+        <span class="programme-time">18h15</span>
+        <div class="programme-desc">
+          <strong>Bal masqué</strong>
+          <span>Deuxième partie</span>
+        </div>
+      </li>
+      <li class="programme-item">
+        <span class="programme-time">19h15</span>
+        <div class="programme-desc">
+          <strong>Place au gâteau !</strong>
+          <span>Happy Birthday Pauline ! 🎂</span>
+        </div>
+      </li>
+      <li class="programme-item">
+        <span class="programme-time">20h00</span>
+        <div class="programme-desc">
+          <strong>Grande tombola</strong>
+          <span>Tirage au sort</span>
+        </div>
+      </li>
+      <li class="programme-item">
+        <span class="programme-time">20h15</span>
+        <div class="programme-desc">
+          <strong>Bal masqué</strong>
+          <span>Dernière partie</span>
+        </div>
+      </li>
+      <li class="programme-item">
+        <span class="programme-time">21h00</span>
+        <div class="programme-desc">
+          <strong>Fin du bal…</strong>
+          <span>… et des festivités !</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
   <!-- ══ FOOTER ══ -->
   <footer>
     <p class="footer-main">🎭 Bal Masqué de Pauline — 12 Décembre 2026 🎭</p>
@@ -759,29 +697,6 @@
   </footer>
 
   <script>
-    // ── Compte à rebours ──
-    const EVENT_DATE = new Date('2026-12-12T16:00:00');
-
-    function updateCountdown() {
-      const now = new Date();
-      const diff = EVENT_DATE - now;
-      if (diff <= 0) {
-        document.getElementById('countdown').innerHTML =
-          '<p style="color: var(--pink-deep); font-size: 1.2rem; letter-spacing: 0.2em;">🎉 C\'est aujourd\'hui ! 🎉</p>';
-        return;
-      }
-      const days    = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const hours   = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-      document.getElementById('cd-days').textContent    = String(days).padStart(2, '0');
-      document.getElementById('cd-hours').textContent   = String(hours).padStart(2, '0');
-      document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
-      document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
-    }
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-
     // ── Galerie : onglets ──
     const galleryTabs = [...document.querySelectorAll('.gallery-tab')];
     function selectTab(tab) {
