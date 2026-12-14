@@ -409,88 +409,6 @@
     .lightbox-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
     .lightbox-next { right: 1rem; top: 50%; transform: translateY(-50%); }
 
-    /* ── RSVP ── */
-    #rsvp {
-      background: rgba(255,255,255,0.35);
-      border-top: 1px solid rgba(194,24,91,0.2);
-      border-bottom: 1px solid rgba(194,24,91,0.2);
-    }
-    .rsvp-form {
-      max-width: 500px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-    }
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-    }
-    .form-group label {
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--pink-deep);
-    }
-    .form-group input,
-    .form-group select,
-    .form-group textarea {
-      background: rgba(255,255,255,0.7);
-      border: 1px solid rgba(194,24,91,0.35);
-      border-radius: 8px;
-      color: var(--ink);
-      font-size: 0.95rem;
-      padding: 0.65rem 0.9rem;
-      font-family: 'Montserrat', sans-serif;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-    .form-group input::placeholder,
-    .form-group textarea::placeholder { color: rgba(43,22,32,0.4); }
-    .form-group input:focus,
-    .form-group select:focus,
-    .form-group textarea:focus {
-      border-color: var(--pink-deep);
-    }
-    .form-group select option { background: var(--white); }
-    .form-group textarea { resize: vertical; min-height: 80px; }
-    .btn-rsvp {
-      background: linear-gradient(135deg, var(--pink-deep) 0%, var(--pink) 100%);
-      border: none;
-      border-radius: 8px;
-      color: white;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 600;
-      font-size: 0.9rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      padding: 0.9rem 2rem;
-      cursor: pointer;
-      transition: opacity 0.2s, transform 0.1s;
-      margin-top: 0.5rem;
-    }
-    .btn-rsvp:hover { opacity: 0.9; }
-    .btn-rsvp:active { transform: scale(0.98); }
-    #rsvp-success {
-      display: none;
-      text-align: center;
-      padding: 2rem;
-      color: var(--plum-soft);
-    }
-    #rsvp-error {
-      text-align: center;
-      color: var(--pink-deep);
-      font-size: 0.9rem;
-    }
-    #rsvp-success .success-icon { font-size: 3rem; display: block; margin-bottom: 1rem; }
-
     /* ── Footer ── */
     footer {
       position: relative;
@@ -513,7 +431,6 @@
     }
 
     @media (max-width: 500px) {
-      .form-row { grid-template-columns: 1fr; }
       nav { gap: 1rem; font-size: 0.75rem; }
       .gallery-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -525,7 +442,6 @@
     <a href="#infos">Infos</a>
     <a href="#programme">Programme</a>
     <a href="#galerie">Photos</a>
-    <a href="#rsvp">RSVP</a>
   </nav>
 
   <!-- ══ HERO ══ -->
@@ -680,29 +596,151 @@
     </div>
     </div>
 
-    <!-- Onglet 2 : photos de la fête (à remplir après le 12 décembre) -->
+    <!-- Onglet 2 : photos de la fête -->
     <div class="gallery-panel" id="panel-fete" role="tabpanel" aria-labelledby="tab-fete" hidden>
-    <p class="gallery-intro">Les photos du bal masqué arriveront ici après la fête 🎭</p>
+    <p class="gallery-intro">Le bal masqué du 12 décembre 🎭</p>
     <div class="gallery-grid">
-      <!-- Pour ajouter une photo de la fête : copie-la dans images/fete/ puis ajoute une ligne comme :
-           <button class="gallery-item"><img src="images/fete/fete-1.jpg" alt="description" loading="lazy"></button>
-           et supprime les cases « À venir » ci-dessous. -->
-      <div class="gallery-placeholder"><span>🎭</span>À venir</div>
-      <div class="gallery-placeholder"><span>✨</span>À venir</div>
-      <div class="gallery-placeholder"><span>🎂</span>À venir</div>
+      <!-- Miniatures dans images/fete/mini/, grandes versions dans images/fete/ (data-full) -->
+      <button class="gallery-item"><img src="images/fete/mini/fete-001.jpg" data-full="images/fete/fete-001.jpg" alt="Bal masqué de Pauline, photo 1" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-002.jpg" data-full="images/fete/fete-002.jpg" alt="Bal masqué de Pauline, photo 2" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-003.jpg" data-full="images/fete/fete-003.jpg" alt="Bal masqué de Pauline, photo 3" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-004.jpg" data-full="images/fete/fete-004.jpg" alt="Bal masqué de Pauline, photo 4" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-005.jpg" data-full="images/fete/fete-005.jpg" alt="Bal masqué de Pauline, photo 5" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-006.jpg" data-full="images/fete/fete-006.jpg" alt="Bal masqué de Pauline, photo 6" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-007.jpg" data-full="images/fete/fete-007.jpg" alt="Bal masqué de Pauline, photo 7" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-008.jpg" data-full="images/fete/fete-008.jpg" alt="Bal masqué de Pauline, photo 8" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-009.jpg" data-full="images/fete/fete-009.jpg" alt="Bal masqué de Pauline, photo 9" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-010.jpg" data-full="images/fete/fete-010.jpg" alt="Bal masqué de Pauline, photo 10" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-011.jpg" data-full="images/fete/fete-011.jpg" alt="Bal masqué de Pauline, photo 11" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-012.jpg" data-full="images/fete/fete-012.jpg" alt="Bal masqué de Pauline, photo 12" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-013.jpg" data-full="images/fete/fete-013.jpg" alt="Bal masqué de Pauline, photo 13" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-014.jpg" data-full="images/fete/fete-014.jpg" alt="Bal masqué de Pauline, photo 14" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/fete/mini/fete-015.jpg" data-full="images/fete/fete-015.jpg" alt="Bal masqué de Pauline, photo 15" loading="lazy"></button>
     </div>
     </div>
 
-    <!-- Onglet 3 : photos du Photo Booth (à remplir après le 12 décembre) -->
+    <!-- Onglet 3 : photos du Photo Booth -->
     <div class="gallery-panel" id="panel-photobooth" role="tabpanel" aria-labelledby="tab-photobooth" hidden>
-    <p class="gallery-intro">Les photos du Photo Booth arriveront ici après la fête 📸</p>
+    <p class="gallery-intro">117 souvenirs du Photo Booth 📸</p>
     <div class="gallery-grid">
-      <!-- Pour ajouter une photo du Photo Booth : copie-la dans images/photobooth/ puis ajoute une ligne comme :
-           <button class="gallery-item"><img src="images/photobooth/photobooth-1.jpg" alt="description" loading="lazy"></button>
-           et supprime les cases « À venir » ci-dessous. -->
-      <div class="gallery-placeholder"><span>📸</span>À venir</div>
-      <div class="gallery-placeholder"><span>🎭</span>À venir</div>
-      <div class="gallery-placeholder"><span>💖</span>À venir</div>
+      <!-- Miniatures dans images/photobooth/mini/, grandes versions dans images/photobooth/ (data-full) -->
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-001.jpg" data-full="images/photobooth/photobooth-001.jpg" alt="Photo Booth du bal masqué, photo 1" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-002.jpg" data-full="images/photobooth/photobooth-002.jpg" alt="Photo Booth du bal masqué, photo 2" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-003.jpg" data-full="images/photobooth/photobooth-003.jpg" alt="Photo Booth du bal masqué, photo 3" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-004.jpg" data-full="images/photobooth/photobooth-004.jpg" alt="Photo Booth du bal masqué, photo 4" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-005.jpg" data-full="images/photobooth/photobooth-005.jpg" alt="Photo Booth du bal masqué, photo 5" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-006.jpg" data-full="images/photobooth/photobooth-006.jpg" alt="Photo Booth du bal masqué, photo 6" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-007.jpg" data-full="images/photobooth/photobooth-007.jpg" alt="Photo Booth du bal masqué, photo 7" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-008.jpg" data-full="images/photobooth/photobooth-008.jpg" alt="Photo Booth du bal masqué, photo 8" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-009.jpg" data-full="images/photobooth/photobooth-009.jpg" alt="Photo Booth du bal masqué, photo 9" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-010.jpg" data-full="images/photobooth/photobooth-010.jpg" alt="Photo Booth du bal masqué, photo 10" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-011.jpg" data-full="images/photobooth/photobooth-011.jpg" alt="Photo Booth du bal masqué, photo 11" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-012.jpg" data-full="images/photobooth/photobooth-012.jpg" alt="Photo Booth du bal masqué, photo 12" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-013.jpg" data-full="images/photobooth/photobooth-013.jpg" alt="Photo Booth du bal masqué, photo 13" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-014.jpg" data-full="images/photobooth/photobooth-014.jpg" alt="Photo Booth du bal masqué, photo 14" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-015.jpg" data-full="images/photobooth/photobooth-015.jpg" alt="Photo Booth du bal masqué, photo 15" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-016.jpg" data-full="images/photobooth/photobooth-016.jpg" alt="Photo Booth du bal masqué, photo 16" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-017.jpg" data-full="images/photobooth/photobooth-017.jpg" alt="Photo Booth du bal masqué, photo 17" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-018.jpg" data-full="images/photobooth/photobooth-018.jpg" alt="Photo Booth du bal masqué, photo 18" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-019.jpg" data-full="images/photobooth/photobooth-019.jpg" alt="Photo Booth du bal masqué, photo 19" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-020.jpg" data-full="images/photobooth/photobooth-020.jpg" alt="Photo Booth du bal masqué, photo 20" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-021.jpg" data-full="images/photobooth/photobooth-021.jpg" alt="Photo Booth du bal masqué, photo 21" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-022.jpg" data-full="images/photobooth/photobooth-022.jpg" alt="Photo Booth du bal masqué, photo 22" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-023.jpg" data-full="images/photobooth/photobooth-023.jpg" alt="Photo Booth du bal masqué, photo 23" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-024.jpg" data-full="images/photobooth/photobooth-024.jpg" alt="Photo Booth du bal masqué, photo 24" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-025.jpg" data-full="images/photobooth/photobooth-025.jpg" alt="Photo Booth du bal masqué, photo 25" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-026.jpg" data-full="images/photobooth/photobooth-026.jpg" alt="Photo Booth du bal masqué, photo 26" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-027.jpg" data-full="images/photobooth/photobooth-027.jpg" alt="Photo Booth du bal masqué, photo 27" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-028.jpg" data-full="images/photobooth/photobooth-028.jpg" alt="Photo Booth du bal masqué, photo 28" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-029.jpg" data-full="images/photobooth/photobooth-029.jpg" alt="Photo Booth du bal masqué, photo 29" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-030.jpg" data-full="images/photobooth/photobooth-030.jpg" alt="Photo Booth du bal masqué, photo 30" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-031.jpg" data-full="images/photobooth/photobooth-031.jpg" alt="Photo Booth du bal masqué, photo 31" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-032.jpg" data-full="images/photobooth/photobooth-032.jpg" alt="Photo Booth du bal masqué, photo 32" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-033.jpg" data-full="images/photobooth/photobooth-033.jpg" alt="Photo Booth du bal masqué, photo 33" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-034.jpg" data-full="images/photobooth/photobooth-034.jpg" alt="Photo Booth du bal masqué, photo 34" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-035.jpg" data-full="images/photobooth/photobooth-035.jpg" alt="Photo Booth du bal masqué, photo 35" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-036.jpg" data-full="images/photobooth/photobooth-036.jpg" alt="Photo Booth du bal masqué, photo 36" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-037.jpg" data-full="images/photobooth/photobooth-037.jpg" alt="Photo Booth du bal masqué, photo 37" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-038.jpg" data-full="images/photobooth/photobooth-038.jpg" alt="Photo Booth du bal masqué, photo 38" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-039.jpg" data-full="images/photobooth/photobooth-039.jpg" alt="Photo Booth du bal masqué, photo 39" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-040.jpg" data-full="images/photobooth/photobooth-040.jpg" alt="Photo Booth du bal masqué, photo 40" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-041.jpg" data-full="images/photobooth/photobooth-041.jpg" alt="Photo Booth du bal masqué, photo 41" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-042.jpg" data-full="images/photobooth/photobooth-042.jpg" alt="Photo Booth du bal masqué, photo 42" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-043.jpg" data-full="images/photobooth/photobooth-043.jpg" alt="Photo Booth du bal masqué, photo 43" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-044.jpg" data-full="images/photobooth/photobooth-044.jpg" alt="Photo Booth du bal masqué, photo 44" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-045.jpg" data-full="images/photobooth/photobooth-045.jpg" alt="Photo Booth du bal masqué, photo 45" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-046.jpg" data-full="images/photobooth/photobooth-046.jpg" alt="Photo Booth du bal masqué, photo 46" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-047.jpg" data-full="images/photobooth/photobooth-047.jpg" alt="Photo Booth du bal masqué, photo 47" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-048.jpg" data-full="images/photobooth/photobooth-048.jpg" alt="Photo Booth du bal masqué, photo 48" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-049.jpg" data-full="images/photobooth/photobooth-049.jpg" alt="Photo Booth du bal masqué, photo 49" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-050.jpg" data-full="images/photobooth/photobooth-050.jpg" alt="Photo Booth du bal masqué, photo 50" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-051.jpg" data-full="images/photobooth/photobooth-051.jpg" alt="Photo Booth du bal masqué, photo 51" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-052.jpg" data-full="images/photobooth/photobooth-052.jpg" alt="Photo Booth du bal masqué, photo 52" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-053.jpg" data-full="images/photobooth/photobooth-053.jpg" alt="Photo Booth du bal masqué, photo 53" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-054.jpg" data-full="images/photobooth/photobooth-054.jpg" alt="Photo Booth du bal masqué, photo 54" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-055.jpg" data-full="images/photobooth/photobooth-055.jpg" alt="Photo Booth du bal masqué, photo 55" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-056.jpg" data-full="images/photobooth/photobooth-056.jpg" alt="Photo Booth du bal masqué, photo 56" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-057.jpg" data-full="images/photobooth/photobooth-057.jpg" alt="Photo Booth du bal masqué, photo 57" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-058.jpg" data-full="images/photobooth/photobooth-058.jpg" alt="Photo Booth du bal masqué, photo 58" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-059.jpg" data-full="images/photobooth/photobooth-059.jpg" alt="Photo Booth du bal masqué, photo 59" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-060.jpg" data-full="images/photobooth/photobooth-060.jpg" alt="Photo Booth du bal masqué, photo 60" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-061.jpg" data-full="images/photobooth/photobooth-061.jpg" alt="Photo Booth du bal masqué, photo 61" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-062.jpg" data-full="images/photobooth/photobooth-062.jpg" alt="Photo Booth du bal masqué, photo 62" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-063.jpg" data-full="images/photobooth/photobooth-063.jpg" alt="Photo Booth du bal masqué, photo 63" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-064.jpg" data-full="images/photobooth/photobooth-064.jpg" alt="Photo Booth du bal masqué, photo 64" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-065.jpg" data-full="images/photobooth/photobooth-065.jpg" alt="Photo Booth du bal masqué, photo 65" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-066.jpg" data-full="images/photobooth/photobooth-066.jpg" alt="Photo Booth du bal masqué, photo 66" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-067.jpg" data-full="images/photobooth/photobooth-067.jpg" alt="Photo Booth du bal masqué, photo 67" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-068.jpg" data-full="images/photobooth/photobooth-068.jpg" alt="Photo Booth du bal masqué, photo 68" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-069.jpg" data-full="images/photobooth/photobooth-069.jpg" alt="Photo Booth du bal masqué, photo 69" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-070.jpg" data-full="images/photobooth/photobooth-070.jpg" alt="Photo Booth du bal masqué, photo 70" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-071.jpg" data-full="images/photobooth/photobooth-071.jpg" alt="Photo Booth du bal masqué, photo 71" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-072.jpg" data-full="images/photobooth/photobooth-072.jpg" alt="Photo Booth du bal masqué, photo 72" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-073.jpg" data-full="images/photobooth/photobooth-073.jpg" alt="Photo Booth du bal masqué, photo 73" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-074.jpg" data-full="images/photobooth/photobooth-074.jpg" alt="Photo Booth du bal masqué, photo 74" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-075.jpg" data-full="images/photobooth/photobooth-075.jpg" alt="Photo Booth du bal masqué, photo 75" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-076.jpg" data-full="images/photobooth/photobooth-076.jpg" alt="Photo Booth du bal masqué, photo 76" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-077.jpg" data-full="images/photobooth/photobooth-077.jpg" alt="Photo Booth du bal masqué, photo 77" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-078.jpg" data-full="images/photobooth/photobooth-078.jpg" alt="Photo Booth du bal masqué, photo 78" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-079.jpg" data-full="images/photobooth/photobooth-079.jpg" alt="Photo Booth du bal masqué, photo 79" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-080.jpg" data-full="images/photobooth/photobooth-080.jpg" alt="Photo Booth du bal masqué, photo 80" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-081.jpg" data-full="images/photobooth/photobooth-081.jpg" alt="Photo Booth du bal masqué, photo 81" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-082.jpg" data-full="images/photobooth/photobooth-082.jpg" alt="Photo Booth du bal masqué, photo 82" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-083.jpg" data-full="images/photobooth/photobooth-083.jpg" alt="Photo Booth du bal masqué, photo 83" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-084.jpg" data-full="images/photobooth/photobooth-084.jpg" alt="Photo Booth du bal masqué, photo 84" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-085.jpg" data-full="images/photobooth/photobooth-085.jpg" alt="Photo Booth du bal masqué, photo 85" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-086.jpg" data-full="images/photobooth/photobooth-086.jpg" alt="Photo Booth du bal masqué, photo 86" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-087.jpg" data-full="images/photobooth/photobooth-087.jpg" alt="Photo Booth du bal masqué, photo 87" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-088.jpg" data-full="images/photobooth/photobooth-088.jpg" alt="Photo Booth du bal masqué, photo 88" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-089.jpg" data-full="images/photobooth/photobooth-089.jpg" alt="Photo Booth du bal masqué, photo 89" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-090.jpg" data-full="images/photobooth/photobooth-090.jpg" alt="Photo Booth du bal masqué, photo 90" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-091.jpg" data-full="images/photobooth/photobooth-091.jpg" alt="Photo Booth du bal masqué, photo 91" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-092.jpg" data-full="images/photobooth/photobooth-092.jpg" alt="Photo Booth du bal masqué, photo 92" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-093.jpg" data-full="images/photobooth/photobooth-093.jpg" alt="Photo Booth du bal masqué, photo 93" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-094.jpg" data-full="images/photobooth/photobooth-094.jpg" alt="Photo Booth du bal masqué, photo 94" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-095.jpg" data-full="images/photobooth/photobooth-095.jpg" alt="Photo Booth du bal masqué, photo 95" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-096.jpg" data-full="images/photobooth/photobooth-096.jpg" alt="Photo Booth du bal masqué, photo 96" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-097.jpg" data-full="images/photobooth/photobooth-097.jpg" alt="Photo Booth du bal masqué, photo 97" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-098.jpg" data-full="images/photobooth/photobooth-098.jpg" alt="Photo Booth du bal masqué, photo 98" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-099.jpg" data-full="images/photobooth/photobooth-099.jpg" alt="Photo Booth du bal masqué, photo 99" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-100.jpg" data-full="images/photobooth/photobooth-100.jpg" alt="Photo Booth du bal masqué, photo 100" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-101.jpg" data-full="images/photobooth/photobooth-101.jpg" alt="Photo Booth du bal masqué, photo 101" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-102.jpg" data-full="images/photobooth/photobooth-102.jpg" alt="Photo Booth du bal masqué, photo 102" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-103.jpg" data-full="images/photobooth/photobooth-103.jpg" alt="Photo Booth du bal masqué, photo 103" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-104.jpg" data-full="images/photobooth/photobooth-104.jpg" alt="Photo Booth du bal masqué, photo 104" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-105.jpg" data-full="images/photobooth/photobooth-105.jpg" alt="Photo Booth du bal masqué, photo 105" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-106.jpg" data-full="images/photobooth/photobooth-106.jpg" alt="Photo Booth du bal masqué, photo 106" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-107.jpg" data-full="images/photobooth/photobooth-107.jpg" alt="Photo Booth du bal masqué, photo 107" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-108.jpg" data-full="images/photobooth/photobooth-108.jpg" alt="Photo Booth du bal masqué, photo 108" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-109.jpg" data-full="images/photobooth/photobooth-109.jpg" alt="Photo Booth du bal masqué, photo 109" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-110.jpg" data-full="images/photobooth/photobooth-110.jpg" alt="Photo Booth du bal masqué, photo 110" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-111.jpg" data-full="images/photobooth/photobooth-111.jpg" alt="Photo Booth du bal masqué, photo 111" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-112.jpg" data-full="images/photobooth/photobooth-112.jpg" alt="Photo Booth du bal masqué, photo 112" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-113.jpg" data-full="images/photobooth/photobooth-113.jpg" alt="Photo Booth du bal masqué, photo 113" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-114.jpg" data-full="images/photobooth/photobooth-114.jpg" alt="Photo Booth du bal masqué, photo 114" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-115.jpg" data-full="images/photobooth/photobooth-115.jpg" alt="Photo Booth du bal masqué, photo 115" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-116.jpg" data-full="images/photobooth/photobooth-116.jpg" alt="Photo Booth du bal masqué, photo 116" loading="lazy"></button>
+      <button class="gallery-item"><img src="images/photobooth/mini/photobooth-117.jpg" data-full="images/photobooth/photobooth-117.jpg" alt="Photo Booth du bal masqué, photo 117" loading="lazy"></button>
     </div>
     </div>
   </section>
@@ -713,49 +751,6 @@
     <img id="lightbox-img" src="" alt="">
     <button class="lightbox-next" aria-label="Photo suivante">›</button>
   </div>
-
-  <!-- ══ RSVP ══ -->
-  <section id="rsvp">
-    <h2 class="section-title">Confirmer ta présence</h2>
-    <div class="divider">♥</div>
-    <form class="rsvp-form" id="rsvp-form" name="rsvp" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="handleRSVP(event)">
-      <input type="hidden" name="form-name" value="rsvp" />
-      <p hidden><label>Ne pas remplir : <input name="bot-field" /></label></p>
-      <div class="form-row">
-        <div class="form-group">
-          <label for="prenom">Prénom</label>
-          <input type="text" id="prenom" name="prenom" placeholder="Ton prénom" required />
-        </div>
-        <div class="form-group">
-          <label for="nom">Nom</label>
-          <input type="text" id="nom" name="nom" placeholder="Ton nom" required />
-        </div>
-      </div>
-      <div class="form-group">
-        <label for="email">Email (pour confirmation)</label>
-        <input type="email" id="email" name="email" placeholder="ton@email.com" />
-      </div>
-      <div class="form-group">
-        <label for="presence">Présence</label>
-        <select id="presence" name="presence" required>
-          <option value="">Choisir...</option>
-          <option value="oui">✅ Oui, je serai là !</option>
-          <option value="non">❌ Je ne pourrai pas venir</option>
-          <option value="peut-etre">🤔 Peut-être, je confirme bientôt</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label for="message">Un message pour Pauline ? (optionnel)</label>
-        <textarea id="message" name="message" placeholder="Écris ton message ici..."></textarea>
-      </div>
-      <button type="submit" class="btn-rsvp">Envoyer ma réponse 🎭</button>
-      <p id="rsvp-error" role="alert" hidden>Oups, l’envoi n’a pas fonctionné. Réessaie dans un instant !</p>
-    </form>
-    <div id="rsvp-success">
-      <span class="success-icon">🎉</span>
-      <p>Merci pour ta réponse !<br>Pauline a hâte de te voir.</p>
-    </div>
-  </section>
 
   <!-- ══ FOOTER ══ -->
   <footer>
@@ -787,29 +782,6 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // ── RSVP (Netlify Forms — notifications email configurées dans Netlify) ──
-    async function handleRSVP(e) {
-      e.preventDefault();
-      const form = e.target;
-      const button = form.querySelector('button[type="submit"]');
-      const error = document.getElementById('rsvp-error');
-      button.disabled = true;
-      error.hidden = true;
-      try {
-        const res = await fetch('/', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(new FormData(form)).toString(),
-        });
-        if (!res.ok) throw new Error(res.status);
-        form.style.display = 'none';
-        document.getElementById('rsvp-success').style.display = 'block';
-      } catch {
-        error.hidden = false;
-        button.disabled = false;
-      }
-    }
-
     // ── Galerie : onglets ──
     const galleryTabs = [...document.querySelectorAll('.gallery-tab')];
     function selectTab(tab) {
@@ -839,7 +811,7 @@
 
     function showPhoto(i) {
       currentPhoto = (i + galleryImgs.length) % galleryImgs.length;
-      lightboxImg.src = galleryImgs[currentPhoto].src;
+      lightboxImg.src = galleryImgs[currentPhoto].dataset.full || galleryImgs[currentPhoto].src;
       lightboxImg.alt = galleryImgs[currentPhoto].alt;
     }
     function closeLightbox() {
